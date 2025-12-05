@@ -1,0 +1,296 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>NIRD - Numérique Inclusif Responsable et Durable</title>
+    <script type="text/javascript" src="jquery-1.12.4.min.js"></script>
+    <style type="text/css">
+        /* CSS 2.1 Styles - Modern Aesthetic / Old Tech */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f8;
+            color: #333333;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        /* Container */
+        #container {
+            width: 960px;
+            margin: 0 auto;
+            text-align: left;
+            background-color: #ffffff;
+            border-left: 1px solid #d1d1d1;
+            border-right: 1px solid #d1d1d1;
+        }
+
+        /* Header */
+        #header {
+            background-color: #003366;
+            color: #ffffff;
+            padding: 20px 40px;
+            height: 80px;
+            border-bottom: 4px solid #002244;
+        }
+
+        #header h1 {
+            margin: 0;
+            font-size: 36px;
+            float: left;
+            line-height: 80px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        .logo-img {
+            float: right;
+            height: 70px;
+            margin-top: 5px;
+            border: 2px solid #ffffff;
+            background-color: #fff;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        /* Intro Section */
+        #intro {
+            padding: 60px 40px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        #intro h2 {
+            color: #003366;
+            font-size: 32px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #003366;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        #intro p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        /* Modern Flat Button (CSS 2.1 compatible) */
+        .btn {
+            display: inline-block;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            border: 1px solid #002244;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #004488;
+            color: #ffffff;
+            text-decoration: none;
+            border-color: #003366;
+        }
+
+        /* Info Block */
+        #more-info {
+            display: none;
+            margin-top: 30px;
+            padding: 30px;
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-left: 5px solid #003366;
+        }
+
+        #more-info h3 {
+            color: #003366;
+            font-size: 22px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        #more-info ul {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+
+        #more-info li {
+            margin-bottom: 10px;
+            list-style-type: square;
+            color: #444;
+        }
+
+        /* Photo Section */
+        #photo {
+            padding: 60px 40px;
+            text-align: center;
+            background-color: #f4f6f8;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+
+        #photo h2 {
+            color: #003366;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        #photo img {
+            max-width: 100%;
+            border: 10px solid #ffffff;
+            background-color: #fff;
+        }
+
+        /* Video Section */
+        #video {
+            padding: 60px 40px;
+            background-color: #222222;
+            /* Dark background */
+            color: #ffffff;
+            text-align: center;
+        }
+
+        #video h2 {
+            color: #ffffff;
+            margin-bottom: 30px;
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        #video iframe {
+            border: 5px solid #444;
+        }
+
+        /* Footer */
+        #footer {
+            background-color: #002244;
+            color: #aaaaaa;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+            border-top: 1px solid #003366;
+        }
+    </style>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            // Effet d'apparition dynamique pour l'intro
+            $('#intro').hide().fadeIn(1500);
+
+            // Interaction basique : Toggle d'un bloc texte
+            $('#toggle-btn').click(function (e) {
+                e.preventDefault();
+                $('#more-info').slideToggle('slow');
+            });
+        });
+    </script>
+</head>
+
+<body>
+
+    <div id="container">
+
+        <div id="header">
+            <h1>NIRD</h1>
+            <!-- Logo image -->
+            <img src="logo.png" alt="NIRD Logo" class="logo-img">
+            <div class="clear"></div>
+        </div>
+
+        <div id="intro">
+            <h2>Bienvenue sur le site de la Démarche NIRD</h2>
+            <p><strong>Pour un numérique libre et écocitoyen dans les établissements scolaires !</strong></p>
+
+            <p>À l’heure où la fin du support de Windows 10 nous rappelle notre dépendance technologique et nous oblige
+                à faire des choix, un collectif enseignant issu de la forge des communs numériques éducatifs invite les
+                établissements scolaires et les collectivités qui les accompagnent à s’engager progressivement vers un
+                Numérique qui soit davantage Inclusif, Responsable et Durable, en rejoignant la « démarche NIRD  ».</p>
+
+            <a href="#" id="toggle-btn" class="btn">En savoir plus sur la démarche</a>
+
+            <div id="more-info">
+                <h3>Au carrefour du double objectif de transformation numérique et de transition écologique</h3>
+                <p>La démarche NIRD repose sur trois piliers :</p>
+                <ul>
+                    <li><strong>Inclusion :</strong> accès équitable au numérique, réduction de la fracture numérique…
+                    </li>
+                    <li><strong>Responsabilité :</strong> usage raisonné et réflexif de technologies souveraines et
+                        respectueuses des données personnelles…</li>
+                    <li><strong>Durabilité :</strong> lutte contre l’obsolescence programmée par le choix de Linux pour
+                        l’équipement, maîtrise des coûts…</li>
+                </ul>
+
+                <p>La démarche, en trois jalons (mobilisation, expérimentation et intégration), est pour le moment
+                    volontairement peu détaillée pour y être co-construite avec les participants. Elle s’adresse dans un
+                    premier temps aux enseignantes et enseignants intéressés en leurs proposant de nous rejoindre sur un
+                    forum Tchap dédié pour échanger, mutualiser, témoigner et aider à engager leur établissement
+                    scolaire en tant que pilote de la démarche.</p>
+
+                <h3>Le choix de Linux</h3>
+                <p>Condition nécessaire mais non suffisante, et parti-pris assumé, l’adoption concrète et graduelle du
+                    système d’exploitation libre Linux au sein de l’établissement scolaire constitue à la fois le socle
+                    et le premier levier de cette démarche. Pour équiper le parc informatique (mais aussi les familles
+                    ou les écoles aux alentours) en y menant notamment des projets de reconditionnement si possible avec
+                    les élèves. Pour ouvrir le champ des possibles pédagogiques. Pour engager petit à petit l’ensemble
+                    de l’établissement scolaire vers un usage frugal et qualitatif du numérique qui soit davantage
+                    aligné avec ses missions de service public.</p>
+
+                <p>Cette démarche s’inspire directement de la réussite du projet d’établissement NIRD du lycée Carnot de
+                    Bruay-la-Buissière qu’elle souhaite voir essaimer et passer à l’échelle, en fédérant les initiatives
+                    existantes et en suscitant de nouvelles initiatives parmi les écoles, les collèges et les lycées
+                    français.</p>
+
+                <p><em>Cette démarche spontanée n’a pas, pour le moment, de reconnaissance ou légitimité officielle.
+                        Elle provient du terrain et est dictée par un certain sentiment d’urgence. Nous mesurons
+                        l’ampleur de la tâche et rien ne pourra se faire à terme sans la mobilisation de nombreux
+                        acteurs, des enseignants jusqu’aux collectivités, et le soutien de l’institution.</em></p>
+
+                <h3>Pour aller plus loin</h3>
+                <ul>
+                    <li>La démarche plus en détails</li>
+                    <li>La liste des premiers établissements pilotes</li>
+                    <li>Le choix Linux de la démarche (ainsi qu’une distribution « démarche NIRD  » à installer et
+                        utiliser)</li>
+                    <li>L’invitation à reconditionner</li>
+                    <li>Une page dédiée aux collectivités</li>
+                    <li>Un argumentaire expliquant et justifiant la démarche</li>
+                </ul>
+
+                <h3>Pour participer</h3>
+                <ul>
+                    <li>Rendez-vous sur notre forum Tchap</li>
+                    <li>Bientôt ici la programmation de webinaires d’information et de formation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="photo">
+            <h2>Notre Vision</h2>
+            <!-- Main photo -->
+            <img src="photoprencipale.webp" alt="NIRD Vision" width="800">
+        </div>
+
+        <div id="video">
+            <h2>Découvrir NIRD en Vidéo</h2>
+            <!-- YouTube Video Integration -->
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/9dbJ5VdzITM" frameborder="0"
+                allowfullscreen></iframe>
+        </div>
+
+        <div id="footer">
+            &copy; 2025 NIRD - Numérique Inclusif Responsable et Durable.
+        </div>
+
+    </div>
+
+</body>
+
+</html>
